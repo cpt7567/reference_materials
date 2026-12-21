@@ -1,0 +1,2 @@
+# This wil make it so that the folders referenced here are not tracked by git.
+local_files/
